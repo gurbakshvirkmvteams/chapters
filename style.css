@@ -1,0 +1,156 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Montserrat", sans-serif;
+}
+
+.flex-align {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.nav-topbar {
+    background-color: black;
+    color: white;
+    padding: 1px 50px;
+}
+
+.topbar-announcements-section {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    padding: 2px 80px;
+    margin: 0 auto;
+    max-width: 1300px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.nav-topbar div {
+    gap: 6px;
+}
+
+span {
+    font-size: 16px;
+}
+
+ul li {
+    list-style-type: none;
+    font-size: 14px;
+}
+
+a {
+    text-decoration: none;
+    color: rgb(48, 47, 47);
+}
+
+.navbar-body {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 80px;
+    position: relative;
+}
+
+.nav-body-right {
+    gap: 25px;
+}
+.right-nav-buttons{
+flex-wrap: wrap;
+}
+.icon-caret {
+    height: 6px;
+    padding-left: 10px;
+}
+
+.currency-btn {
+    border: 1px solid black;
+    padding: 10px 20px;
+}
+
+.logo svg {
+    height: 30px;
+    position: absolute;
+    top: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.menu-overlay-left,
+.menu-overlay-right {
+    display: flex;
+    flex-direction: column;
+}
+
+.menu-overlay-left ul {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding-top: 10px;
+}
+
+.menu-overlay {
+    max-width: 1100px;
+    width: 100%;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    background-color: white;
+    padding: 50px 50px;
+    border-radius: 0px 0px 20px 20px;
+    gap: 40px;
+    opacity: 0;
+    pointer-events: none;
+    visibility: hidden;
+}
+
+.shopbtn:hover .menu-overlay {
+    transition: all 0.2s linear;
+    opacity: 1;
+    pointer-events: all;
+    visibility: visible;
+}
+
+.menu-overlay-img-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    place-items: center;
+    gap: 25px;
+}
+
+.image-tile img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.overlay-texts {
+    margin-top: 0.4em;
+    font-size: 16px;
+    font-weight: 500;
+    text-align: center;
+    word-wrap: nowrap;
+}
+
+.image-tile img {
+    border-radius: 20px;
+    overflow: hidden;
+    aspect-ratio: 16/11;
+}
+
+.overlay-headings {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.navbarbuttons {
+    font-weight: 700;
+    padding: 12px;
+}
+
+.main {
+    background-color: grey;
+    height: 100vh;
+}
