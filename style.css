@@ -2,6 +2,7 @@
     margin: 0;
     padding: 0;
     font-family: "Montserrat", sans-serif;
+    box-sizing: border-box;
 }
 
 .flex-align {
@@ -19,9 +20,9 @@
 .topbar-announcements-section {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    padding: 2px 80px;
+    padding: 3px 40px;
     margin: 0 auto;
-    max-width: 1300px;
+    max-width: 1400px;
     width: 100%;
     margin: 0 auto;
 }
@@ -47,16 +48,18 @@ a {
 .navbar-body {
     display: flex;
     justify-content: space-between;
-    padding: 10px 80px;
+    padding: 10px 70px;
     position: relative;
 }
 
 .nav-body-right {
     gap: 25px;
 }
-.right-nav-buttons{
-flex-wrap: wrap;
+
+.right-nav-buttons {
+    flex-wrap: wrap;
 }
+
 .icon-caret {
     height: 6px;
     padding-left: 10px;
@@ -110,6 +113,58 @@ flex-wrap: wrap;
     opacity: 1;
     pointer-events: all;
     visibility: visible;
+}
+
+.morebtn:hover .menu-overlay {
+    transition: all 0.2s linear;
+    opacity: 1;
+    pointer-events: all;
+    visibility: visible;
+}
+
+.menu-imageleft {
+    background:linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)),  url(assets/Book_Spread_2_Mock_Up_-_Travel.jpg);
+}
+
+.menu-imageright {
+    background: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)), url(assets/22.webp);
+}
+
+.menu-image {
+    padding: 80px 30px 20px;
+    border-radius: 20px;
+    overflow: hidden;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+}
+.menu-image-background-overlay{
+    /* position: absolute;
+    background-color: red;
+    width: 100%; */
+}
+.menu-image-heading {
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 25px;
+    color: white;
+    text-shadow: 0 1px 4px rgba(0, 0, 0, .45);
+}
+
+.menu-image-description {
+    font-size: 14px;
+    line-height: 1.4;
+    max-width: 300px;
+    color: white;
+    text-shadow: 0 1px 4px rgba(0, 0, 0, .45);
+}
+
+.menu-image-cta {
+    margin-top: 8px;
+    font-weight: 600;
+    color: white;
+    text-shadow: 0 1px 4px rgba(0, 0, 0, .45);
 }
 
 .menu-overlay-img-grid {
